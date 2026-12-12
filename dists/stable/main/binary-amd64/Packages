@@ -1,0 +1,19 @@
+Package: elio
+Version: 1.16.0-1
+Architecture: amd64
+Homepage: https://elio-fm.github.io/
+Maintainer: Miguel Regueiro <67692547+MiguelRegueiro@users.noreply.github.com>
+Installed-Size: 19907
+Depends: desktop-file-utils, hicolor-icon-theme, libc6 (>= 2.35)
+Priority: optional
+Section: utils
+Filename: pool/main/e/elio/elio_1.16.0-1_amd64.deb
+Size: 6970016
+SHA256: 471c69b30e51a13aa98eb6ab44e2b133903fc3de7de645b22a03c4e6db880437
+SHA1: 0379c69ea76a9656de0925afe22f5f47add542fb
+MD5sum: 929748abc69d002e75093564778b1b09
+Description: Snappy, batteries-included terminal file manager with rich previews, inline
+ images, bulk actions, and trash support.
+ elio is a snappy, batteries-included terminal file manager with rich previews,
+ inline images, bulk actions, and trash support.
+

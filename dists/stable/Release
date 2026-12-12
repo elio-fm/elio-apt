@@ -1,0 +1,29 @@
+Origin: elio-fm
+Label: elio
+Suite: stable
+Codename: stable
+Date: Sat, 12 Dec 2026 09:52:01 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Official elio apt repository
+MD5Sum:
+ ce62758f01bf58c973a0041b93755593 776 main/binary-amd64/Packages
+ 6bb94bf32cb4862250c030959ac16b5a 492 main/binary-amd64/Packages.gz
+ 33a4f797e8dea5dd82711d9f703c4606 122 main/binary-amd64/Release
+ c46e238201eb79dd9ce766221cac542f 776 main/binary-arm64/Packages
+ 892f55664833084b138873f6d0f3c9d7 488 main/binary-arm64/Packages.gz
+ ec43f4dd3b170c4ece2a07f4663923d5 122 main/binary-arm64/Release
+SHA1:
+ 05c05fff706358088acb2605a3ecac0d87b78288 776 main/binary-amd64/Packages
+ 0a2b830d52954b082ce24328200f5790261504f9 492 main/binary-amd64/Packages.gz
+ 0320829091020e178934ae5e8221f4141ff36fb6 122 main/binary-amd64/Release
+ b7b8d0f2a815c11ae3c1b9de2ced6e0c6f1c2c62 776 main/binary-arm64/Packages
+ 8e837670e36157948455b42c8c1ef0739e589f42 488 main/binary-arm64/Packages.gz
+ ad814b9cbf1306af77dbfd163533a0dc5f39a75f 122 main/binary-arm64/Release
+SHA256:
+ d6a44bf26aacd1714c6f6fda7491947fe0219c9a4e8bbb3aefb751ad8e7a05a2 776 main/binary-amd64/Packages
+ a3b58fa88fb50119b87a028fb95fd87799192776c40cd245a5447e5cdd073045 492 main/binary-amd64/Packages.gz
+ e289a692f4f7ce25d257fbb6c8fc305f8f7470384b952ef2e27758af50163abd 122 main/binary-amd64/Release
+ 03815b73d778f7df42d0bf171ad238039219882a9768848308f51144c96f5e8d 776 main/binary-arm64/Packages
+ b9c904047bcf452a44ecd6a62bbf04c4a24fe99d6ce21625116e4a97d86e4b27 488 main/binary-arm64/Packages.gz
+ ecafb8e228e370e3924e55692949e9e76b7fd113baf54d9c5195411c930c2023 122 main/binary-arm64/Release
